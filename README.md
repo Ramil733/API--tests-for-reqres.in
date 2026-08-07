@@ -1,3 +1,5 @@
+# API-автотесты для reqres.in
+
 ```bash
 python -m venv venv
 ```
@@ -17,4 +19,5 @@ pytest -v
 pytest tests/test_users.py -v
 ```
 
+## Screenshot
 ![Скриншот тестов](screenshot.png)
