@@ -9,7 +9,9 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
-
+```bash
+mv .env.example .env    
+```
 ## Все тесты
 ```bash
 pytest -v
